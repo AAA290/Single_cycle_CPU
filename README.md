@@ -30,6 +30,6 @@
 &emsp;&emsp;&emsp;|-alu_tb.v （ALU 测试文件）  
 &emsp;&emsp;&emsp;|-cpu_tb.v （cpu 整体测试文件）  
 &emsp;&emsp;&emsp;|-id_tb.v  （译码器测试文件）  
-&emsp;&emsp;|-<test>（cpu整体测试小程序源码文件夹）  
+&emsp;&emsp;|-test （cpu整体测试小程序源码文件夹）  
 &emsp;&emsp;&emsp;|-for循环 （for 循环求和小程序源码、汇编、机器码文件夹）  
 &emsp;&emsp;&emsp;|-Feibonacci  （斐波那契小程序源码、汇编、机器码文件夹）  
