@@ -23,13 +23,13 @@
 ## 项目文件夹结构
 |-project_1.zip (vivado 项目文件夹打包）    
 |-计组大作业一报告.pdf  
-|-<src> （源代码文件夹）  
->|-<verilog> （cpu设计文件源码文件夹）  
->>|-<IP> （IP核文件）  
->>|-<testbench> （TESTBENCH 文件源码文件夹）  
+|-<src>（源代码文件夹）  
+>|-<verilog>（cpu设计文件源码文件夹）  
+>>|-<IP>（IP核文件）  
+>>|-<testbench>（TESTBENCH 文件源码文件夹）  
 >>>|-alu_tb.v （ALU 测试文件）  
 >>>|-cpu_tb.v （cpu 整体测试文件）  
 >>>|-id_tb.v  （译码器测试文件）  
-|-<test> （cpu整体测试小程序源码文件夹）  
->>>|-<for循环> （for 循环求和小程序源码、汇编、机器码文件夹）  
->>>|-<Feibonacci>   （斐波那契小程序源码、汇编、机器码文件夹）  
+&emsp;&emsp;|-<test>（cpu整体测试小程序源码文件夹）  
+>>>|-<for循环>（for 循环求和小程序源码、汇编、机器码文件夹）  
+>>>|-<Feibonacci>（斐波那契小程序源码、汇编、机器码文件夹）  
