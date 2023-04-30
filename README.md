@@ -29,7 +29,7 @@
    >> testbench  （TESTBENCH 文件源码文件夹）  
    >>> alu_tb.v （ALU 测试文件）  
        cpu_tb.v （cpu 整体测试文件）  
-       id_tb.v  （译码器测试文件）
+       id_tb.v  （译码器测试文件）  
    >> test  （cpu整体测试小程序源码文件夹）  
 >>> for 循环 （for 循环求和小程序源码、汇编、机器码文件夹）  
 >>> Feibonacci   （斐波那契小程序源码、汇编、机器码文件夹）  
