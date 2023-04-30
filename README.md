@@ -14,20 +14,20 @@
 
 
 ## 参考资料
-（1）RISC-V 手册 一本开源指令集的指南 DAVID PATTERSON, ANDREW WATERMAN 翻译:勾凌睿,黄成,刘志刚 /
-（2）康振邦-RISCV 指令集分类（译码版）_v4_2020.1.25 /
-（3）The RISC-V Instruction Set Manual Volume II: Privileged Architecture Document Version 20211203 /
-（4）The RISC-V Instruction Set Manual Volume I: Unprivileged ISA Document Version 20191213 /
+（1）RISC-V 手册 一本开源指令集的指南 DAVID PATTERSON, ANDREW WATERMAN 翻译:勾凌睿,黄成,刘志刚  
+（2）康振邦-RISCV 指令集分类（译码版）_v4_2020.1.25  
+（3）The RISC-V Instruction Set Manual Volume II: Privileged Architecture Document Version 20211203  
+（4）The RISC-V Instruction Set Manual Volume I: Unprivileged ISA Document Version 20191213  
 （5）所有课程 PPT
 
 ## 项目文件夹结构
-|——project_1.zip #vivado 项目文件夹打包 /
-|——计组大作业一报告.pdf /
-|——<src> #源代码文件夹 /
-   |——<verilog>  cpu 设计文件源码文件夹 /
-   |——<IP>  IP核文件 /
-   |——<testbench>  TESTBENCH 文件源码文件夹 /
-      |——alu_tb.v  ALU 测试文件 /
+|——project_1.zip #vivado 项目文件夹打包  
+|——计组大作业一报告.pdf  
+|——<src> #源代码文件夹  
+   |——<verilog>  cpu 设计文件源码文件夹  
+   |——<IP>  IP核文件  
+   |——<testbench>  TESTBENCH 文件源码文件夹  
+      |——alu_tb.v  ALU 测试文件  
       |——cpu_tb.v   cpu 整体测试文件 <br/>
       |——id_tb.v   译码器测试文件
    |——<test>  cpu整体测试小程序源码文件夹
