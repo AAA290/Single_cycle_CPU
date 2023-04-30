@@ -1,39 +1,37 @@
 # 单周期哈佛结构CPU
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+## 项目环境
+设计语言：Verilog 硬件描述语言
+仿真环境：Vivado 2018.3 版本
 
-#### 软件架构
-软件架构说明
+## 任务目标
+课程设计要求：设计一个兼容 32 位 MIPS 或 RISC-V 指令集的单周期 CPU 核
+指令集： RISC-V 指令集（RV32I）
+设计目标：
+（1）使用哈佛结构的单周期 CPU
+（2）支持 RV32I 基础整数指令集中除“状态与控制”类指令外的所有指令
+（3）能够运行简单的小程序，且充分利用 RV32I 指令集。
 
+## 参考资料
+（1）RISC-V 手册 一本开源指令集的指南 DAVID PATTERSON, ANDREW
+WATERMAN 翻译:勾凌睿,黄成,刘志刚
+（2）康振邦-RISCV 指令集分类（译码版）_v4_2020.1.25
+（3）The RISC-V Instruction Set Manual Volume II: Privileged Architecture Document
+Version 20211203
+（4）The RISC-V Instruction Set Manual Volume I: Unprivileged ISA Document Version
+20191213
+（5）所有课程 PPT（指导老师：周睿）
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## 项目文件夹结构
+|——project_1.zip #vivado 项目文件夹打包
+|——计组大作业一报告.pdf
+|——<src> #源代码文件夹
+   |——<verilog>  cpu 设计文件源码文件夹
+   |——<IP>  IP核文件
+   |——<testbench>  TESTBENCH 文件源码文件夹
+      |——alu_tb.v  ALU 测试文件
+      |——cpu_tb.v   cpu 整体测试文件
+      |——id_tb.v   译码器测试文件
+   |——<test>  cpu整体测试小程序源码文件夹
+      |——<for 循环>   for 循环求和小程序源码、汇编、机器码文件夹
+      |——<Feibonacci>   斐波那契小程序源码、汇编、机器码文件夹
